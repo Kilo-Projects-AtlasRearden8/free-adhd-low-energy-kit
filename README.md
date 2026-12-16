@@ -1,6 +1,6 @@
 # Freebies Kit: Low-Energy Task List
 
-Printable, no-account productivity pages for low-energy days. Built for ADHD, chronic illness, and anyone whose to-do list feels overwhelming. One focus per page, no setup required.
+Printable, no-account productivity pages for low-energy days. Built for ADHD, chronic illness, and anyone whose to-do list feels overwhelming. One focus per page, no setup required. Just print and go.
 
 Published by **Asdale Dynamics, LLC** — beginner-friendly AI education, books, and practical tools (dylanasdale.github.io).
 
@@ -49,3 +49,13 @@ Created and published by **Asdale Dynamics, LLC** (Dylan Asdale, registered nurs
 ## License
 
 MIT License. Copyright (c) 2026 Asdale Dynamics, LLC. See `LICENSE`.
+
+## Testing
+
+This kit includes an offline test suite. Run it with:
+
+```bash
+npm test
+```
+
+All tests pass without network access.

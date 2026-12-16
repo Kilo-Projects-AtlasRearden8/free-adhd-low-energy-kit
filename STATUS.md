@@ -6,7 +6,7 @@ A free, printable, no-account low-energy productivity kit for ADHD / low-energy 
 
 Files:
 - `idea.md` — problem statement, audience, current pain, alternatives, verdict (VERDICT: BUILD)
-- `README.md` — description, Usage section with copy-paste commands, Asdale Dynamics credit, license note
+- `README.md` — description, warm plain-English usage guide with copy-paste commands, Asdale Dynamics credit, license note, testing instructions
 - `LICENSE` — MIT License, Copyright (c) 2026 Asdale Dynamics, LLC
 - `pages/low-energy-task-list.md` — one-task list with energy rating
 - `pages/brain-dump.md` — unordered brain-dump page
