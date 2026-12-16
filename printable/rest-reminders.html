@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Rest Reminders — Asdale Dynamics, LLC</title>
+<style>
+  @page { size: Letter; margin: 18mm 16mm 18mm 16mm; }
+  * { box-sizing: border-box; }
+  body {
+    font-family: Georgia, "Times New Roman", serif;
+    color: #2b2b2b;
+    line-height: 1.5;
+    padding: 0;
+    margin: 0;
+    font-size: 11.5pt;
+  }
+  .page {
+    max-width: 190mm;
+    margin: 0 auto;
+    padding: 10mm 6mm;
+    border: 1.5pt solid #8c6d8c;
+    border-radius: 6pt;
+    background: #f8f5f8;
+  }
+  h1 {
+    font-size: 17pt;
+    margin: 0 0 4mm 0;
+    color: #6d4c6d;
+    border-bottom: 2pt solid #b99ab9;
+    padding-bottom: 2mm;
+  }
+  .subtitle {
+    font-size: 10pt;
+    color: #5a5a5a;
+    margin: 0 0 6mm 0;
+    font-style: italic;
+  }
+  ul { margin: 2mm 0 4mm 0; padding-left: 7mm; }
+  li { margin: 0 0 2.5mm 0; }
+  .checkbox {
+    display: inline-block;
+    width: 7mm; height: 7mm;
+    border: 1pt solid #6d4c6d;
+    border-radius: 1.5pt;
+    margin-right: 3mm;
+    vertical-align: middle;
+    background: #fff;
+  }
+  .rule {
+    background: #efecef;
+    border-left: 3pt solid #b99ab9;
+    padding: 2.5mm 4mm;
+    margin: 5mm 0;
+    font-size: 10.5pt;
+  }
+  .stoptime {
+    margin-top: 4mm;
+    font-size: 10.5pt;
+    background: #efecef;
+    border: 1pt dashed #b99ab9;
+    border-radius: 3pt;
+    padding: 2.5mm 4mm;
+  }
+  footer {
+    margin-top: 7mm;
+    font-size: 8.5pt;
+    color: #7a7a7a;
+    border-top: 0.5pt solid #c9b9c9;
+    padding-top: 2mm;
+  }
+  @media screen {
+    body { background: #e9e0e9; padding: 12mm 0; }
+    .page { box-shadow: 0 2pt 8pt rgba(0,0,0,0.12); }
+  }
+  @media print {
+    body { background: #fff; padding: 0; }
+    .page { border: none; box-shadow: none; background: #fff; }
+    .checkbox { border-color: #000; }
+    a { color: inherit; text-decoration: none; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <h1>Rest Reminders</h1>
+  <p class="subtitle">Rest is productive. You don&rsquo;t have to earn it.</p>
+  <ul>
+    <li><span class="checkbox"></span>Drink a glass of water</li>
+    <li><span class="checkbox"></span>Stretch for 30 seconds</li>
+    <li><span class="checkbox"></span>Step outside for fresh air (even one minute)</li>
+    <li><span class="checkbox"></span>Look away from screens for 20 seconds</li>
+    <li><span class="checkbox"></span>Take a 5-minute break between tasks</li>
+    <li><span class="checkbox"></span>Permission to nap</li>
+    <li><span class="checkbox"></span>Permission to stop</li>
+  </ul>
+  <p class="rule">Rest isn&rsquo;t laziness. A nurse on night shifts, a parent up with a baby, anyone pushing through a low day &mdash; resting now means you can continue later.</p>
+  <div class="stoptime"><strong>My gentle stop time tonight:</strong> __________</div>
+  <footer>
+    Published by <strong>Asdale Dynamics, LLC</strong> &mdash; low-demand tools for low-energy days.<br>
+    More at dylanasdale.github.io &bull; MIT License &mdash; Copyright (c) 2026 Asdale Dynamics, LLC
+  </footer>
+</div>
+</body>
+</html>

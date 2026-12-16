@@ -1,0 +1,10 @@
+{
+  "name": "free-adhd-low-energy-kit",
+  "version": "1.0.0",
+  "description": "Printable, no-account low-energy productivity kit: task list, brain dump, body-doubling card, rest reminders. Published by Asdale Dynamics, LLC.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}
